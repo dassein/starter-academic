@@ -39,6 +39,7 @@ design:
 * [Conference on Vision and Intelligent Systems (CVIS)](https://cvis2021.weebly.com/)
 
 ## Journal Reviewer
+* [Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/)
 * [IEEE Transactions on Signal Processing (TSP)](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=78)
 * [Stochastic Systems](https://pubsonline.informs.org/journal/stsy)
 * [Plant Methods](https://plantmethods.biomedcentral.com/) - Online journal for the plant research community
