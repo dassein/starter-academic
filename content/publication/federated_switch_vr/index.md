@@ -29,8 +29,8 @@ tags:
 - Variance Reduction
 
 # Add public resources when available. Do not expose private submission links.
-url_preprint: ""
-url_pdf: ""
+url_preprint: "https://arxiv.org/abs/2601.16897"
+url_pdf: "publication/federated_switch_vr.pdf"
 url_code: ""
 url_dataset: ""
 url_poster: ""
